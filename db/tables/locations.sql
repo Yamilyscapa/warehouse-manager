@@ -1,0 +1,8 @@
+CREATE TABLE locations (
+    id VARCHAR(50) PRIMARY KEY, -- Ej: 'TOL-01', 'BODEGA-NORTE'
+    name VARCHAR(255) NOT NULL,
+    address TEXT,
+    manager_name VARCHAR(255),
+    is_active BOOLEAN NOT NULL DEFAULT true,
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
