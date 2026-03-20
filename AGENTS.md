@@ -54,6 +54,13 @@ Before finishing a task, agents should do the following when applicable:
 - If SQL was changed, verify that `db/db.sql` still includes every required schema file.
 - If new files were added, confirm they are placed in the correct layer (`cmd/`, `internal/`, or `db/`).
 
+## Commit Message Guidance
+
+- When finishing a task, always suggest a comprehensive commit message.
+- Use this format exactly: `[feat/chore/fix/etc...](scope message): Full message`
+- The prefix should reflect the type of change, the scope should identify the affected area, and the full message should clearly describe the result.
+- Example: `feat(inventory): add initial stock movement validation and persistence flow`
+
 ## Known State
 
 - The repository currently has a minimal Go bootstrap and a schema-first database layout.
